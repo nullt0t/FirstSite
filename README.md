@@ -1,0 +1,1 @@
+Hello, this is another iteration of my website, where I will now be learning how to code and not rely on A.I. as much. I see it is a craft as well, much like many skilled crafts, and would like to learn.
