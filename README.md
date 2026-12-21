@@ -1,2 +1,1 @@
-I don't know what I'm doing but this is kinda fun and interacting with from time to time.
-Machine Learning was used to help build the initial framework of the website along with helping find errors, first time website owner. 
+Hello, this is another iteration of my website, where I will now be learning how to code and not rely on A.I. as much. I see it is a craft as well, much like many skilled crafts, and would like to learn.
