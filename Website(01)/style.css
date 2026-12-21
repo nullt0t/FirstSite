@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #0b0b0b;
+  color: #7D0838;
+  font-family: monospace;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+.main {
+  min-height: 75vh;
+  display: grid;
+  place-items: center;
+}
+
+.scene {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-image: url("images-( ◉◞౪◟◉)/eclipsewebsitebackground.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.binary-link {
+  position: absolute;
+  translate: -50% -50%;
+  color: white;
+  font-family: monospace;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.binary-link:focus-visible {
+  outline: 2px solid #d49af5;
+  outline-offset: 6px;
+}
+
+.binary-link:focus-visible {
+  outline: 2px solid #d49af5;
+  outline-offset: 6px;
+}
+
+.blog     { left: 24%; top: 36%; }
+.stories  { left: 17%; top: 55%; }
+.nature   { left: 24%; top: 73%; }
+
+.creations { left: 76%; top: 39%; }
+.music    { left: 83%; top: 55%; }
+.links    { left: 75%; top: 73%; }
+
+.binary-link span {
+  display: inline-block;
+  white-space: nowrap;
+  animation: symbol-jitter 350ms steps(1) infinite;
+}
+
+@keyframes symbol-jitter {
+  0%, 100% { transform: translate(0, 0); }
+  20%      { transform: translate(-1px, 1px); }
+  40%      { transform: translate(1px, -1px); }
+  60%      { transform: translate(-1px, 0); }
+  80%      { transform: translate(1px, 1px); }
+}
+
+/* Stops movement for those who want reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  .binary-link span {
+    animation: none;
+  }
+}
